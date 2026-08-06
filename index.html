@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Homepage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <img src="images/logo.svg" alt="Logo">
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <img src="images/icon-menu.svg" alt="" id="navToggleIcon">
+      </button>
+
+      <nav class="primary-nav" id="primaryNav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">New</a></li>
+          <li><a href="#">Popular</a></li>
+          <li><a href="#">Trending</a></li>
+          <li><a href="#">Categories</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </header>
+
+  <main class="content-grid">
+
+    <article class="hero">
+      <img class="hero__image" src="images/image-web-3-desktop.jpg" alt="Illustration of colorful abstract blocks">
+      <h1 class="hero__title">The Bright Future of Web 3.0?</h1>
+      <p class="hero__text">
+        We dive into the next evolution of the web that claims to put the power of the platforms
+        back into the hands of the people. But is it really fulfilling its promise?
+      </p>
+      <a href="#" class="btn-read-more">Read More</a>
+    </article>
+
+    <aside class="new-articles">
+      <h2>New</h2>
+
+      <article class="new-articles__item">
+        <h3><a href="#">Hydrogen VS Electric Cars</a></h3>
+        <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+      </article>
+
+      <article class="new-articles__item">
+        <h3><a href="#">The Downsides of AI Artistry</a></h3>
+        <p>What are the possible adverse effects of on-demand AI image generation?</p>
+      </article>
+
+      <article class="new-articles__item">
+        <h3><a href="#">Is VC Funding Drying Up?</a></h3>
+        <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+      </article>
+    </aside>
+
+    <section class="top-stories">
+      <article class="top-story">
+        <img src="images/image-retro-pcs.jpg" alt="Retro computer">
+        <div class="top-story__body">
+          <span class="top-story__number">01</span>
+          <h3><a href="#">Reviving Retro PCs</a></h3>
+          <p>What happens when old PCs are given modern upgrades?</p>
+        </div>
+      </article>
+
+      <article class="top-story">
+        <img src="images/image-top-laptops.jpg" alt="Laptop">
+        <div class="top-story__body">
+          <span class="top-story__number">02</span>
+          <h3><a href="#">Top 10 Laptops of 2022</a></h3>
+          <p>Our best picks for various needs and budgets.</p>
+        </div>
+      </article>
+
+      <article class="top-story">
+        <img src="images/image-gaming-growth.jpg" alt="Hand holding a game controller">
+        <div class="top-story__body">
+          <span class="top-story__number">03</span>
+          <h3><a href="#">The Growth of Gaming</a></h3>
+          <p>How the pandemic has sparked fresh opportunities.</p>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
